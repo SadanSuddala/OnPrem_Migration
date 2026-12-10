@@ -1,0 +1,22 @@
+{
+	"name": "LS_SqlServerTable_INCREMENTAL",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"description": "Self Hosted IR for Onprem Parent",
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "SADAN-9QQSBD5\\SQLEXPRESS",
+			"database": "SqlMigration",
+			"encrypt": "optional",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "sa",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiIzYWQzMThjYy1jOGVjLTRmOTMtODViZC0zZDFlMTVlNDUxN2YiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "integrationRuntime1",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}

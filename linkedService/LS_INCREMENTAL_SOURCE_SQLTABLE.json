@@ -1,0 +1,21 @@
+{
+	"name": "LS_INCREMENTAL_SOURCE_SQLTABLE",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "SADAN-9QQSBD5\\SQLEXPRESS",
+			"database": "SQLMIGRATION",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "SA",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiJkNDM4NGRiZi02NzAyLTQyMjQtOGY5MC1lZWY1ZjI1OTAxNGEiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "integrationRuntime1",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}

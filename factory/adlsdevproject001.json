@@ -1,0 +1,16 @@
+{
+	"name": "adlsdevproject001",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "6b3ae55f-779f-4be8-a6d9-b1bc940f83a0",
+		"tenantId": "73bc6a4f-31b7-41ea-bd69-5a59a9c3bcb8"
+	}
+}
