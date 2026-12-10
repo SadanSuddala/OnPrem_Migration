@@ -1,0 +1,175 @@
+{
+	"$schema": "http://schema.management.azure.com/schemas/2015-01-01/deploymentTemplate.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"type": "string",
+			"metadata": "Data Factory name",
+			"defaultValue": "adlsdevproject001"
+		},
+		"DS_SQLTABLE_Parquet1_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'DS_SQLTABLE_Parquet1'"
+		},
+		"LS_INCREMENTAL_SOURCE_SQLTABLE_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'LS_INCREMENTAL_SOURCE_SQLTABLE'"
+		},
+		"LS_SQLSERVER_TABLE_MAXVALUE_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'LS_SQLSERVER_TABLE_MAXVALUE'"
+		},
+		"LS_SqlServerTable_INCREMENTAL_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'LS_SqlServerTable_INCREMENTAL'"
+		},
+		"SqlServer1_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'SqlServer1'"
+		},
+		"DS_SQLTABLE_Parquet1_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://outputdevproject001.dfs.core.windows.net/"
+		},
+		"LS_INCREMENTAL_SOURCE_SQLTABLE_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "SADAN-9QQSBD5\\SQLEXPRESS"
+		},
+		"LS_INCREMENTAL_SOURCE_SQLTABLE_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "SQLMIGRATION"
+		},
+		"LS_INCREMENTAL_SOURCE_SQLTABLE_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "SA"
+		},
+		"LS_SQLSERVER_TABLE_MAXVALUE_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "SADAN-9QQSBD5\\SQLEXPRESS"
+		},
+		"LS_SQLSERVER_TABLE_MAXVALUE_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "SQLMIGRATION"
+		},
+		"LS_SQLSERVER_TABLE_MAXVALUE_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "SA"
+		},
+		"LS_SqlServerTable_INCREMENTAL_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "SADAN-9QQSBD5\\SQLEXPRESS"
+		},
+		"LS_SqlServerTable_INCREMENTAL_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "SqlMigration"
+		},
+		"LS_SqlServerTable_INCREMENTAL_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "sa"
+		},
+		"SqlServer1_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "SADAN-9QQSBD5\\SQLEXPRESS"
+		},
+		"SqlServer1_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "sqlmigration"
+		},
+		"SqlServer1_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "sa"
+		},
+		"integrationRuntime1_properties_typeProperties_linkedInfo_resourceId": {
+			"type": "string",
+			"defaultValue": "/subscriptions/bcae9905-c02b-4e0b-933a-52e3f395b320/resourcegroups/rgdevsampleproject/providers/Microsoft.DataFactory/factories/adfdevsampleproj/integrationruntimes/integrationRuntime1"
+		},
+		"containerUri": {
+			"type": "string",
+			"metadata": "URI to storage account containing linked ARM templates"
+		},
+		"containerSasToken": {
+			"type": "string",
+			"metadata": "Sas token to storage account containing linked ARM templates"
+		}
+	},
+	"variables": {
+		"factoryId": "[concat('Microsoft.DataFactory/factories/', parameters('factoryName'))]"
+	},
+	"resources": [
+		{
+			"name": "adlsdevproject001_ArmTemplate_0",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_0.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					},
+					"DS_SQLTABLE_Parquet1_accountKey": {
+						"value": "[parameters('DS_SQLTABLE_Parquet1_accountKey')]"
+					},
+					"LS_INCREMENTAL_SOURCE_SQLTABLE_password": {
+						"value": "[parameters('LS_INCREMENTAL_SOURCE_SQLTABLE_password')]"
+					},
+					"LS_SQLSERVER_TABLE_MAXVALUE_password": {
+						"value": "[parameters('LS_SQLSERVER_TABLE_MAXVALUE_password')]"
+					},
+					"LS_SqlServerTable_INCREMENTAL_password": {
+						"value": "[parameters('LS_SqlServerTable_INCREMENTAL_password')]"
+					},
+					"SqlServer1_password": {
+						"value": "[parameters('SqlServer1_password')]"
+					},
+					"integrationRuntime1_properties_typeProperties_linkedInfo_resourceId": {
+						"value": "[parameters('integrationRuntime1_properties_typeProperties_linkedInfo_resourceId')]"
+					},
+					"DS_SQLTABLE_Parquet1_properties_typeProperties_url": {
+						"value": "[parameters('DS_SQLTABLE_Parquet1_properties_typeProperties_url')]"
+					},
+					"LS_INCREMENTAL_SOURCE_SQLTABLE_properties_typeProperties_server": {
+						"value": "[parameters('LS_INCREMENTAL_SOURCE_SQLTABLE_properties_typeProperties_server')]"
+					},
+					"LS_INCREMENTAL_SOURCE_SQLTABLE_properties_typeProperties_database": {
+						"value": "[parameters('LS_INCREMENTAL_SOURCE_SQLTABLE_properties_typeProperties_database')]"
+					},
+					"LS_INCREMENTAL_SOURCE_SQLTABLE_properties_typeProperties_userName": {
+						"value": "[parameters('LS_INCREMENTAL_SOURCE_SQLTABLE_properties_typeProperties_userName')]"
+					},
+					"LS_SQLSERVER_TABLE_MAXVALUE_properties_typeProperties_server": {
+						"value": "[parameters('LS_SQLSERVER_TABLE_MAXVALUE_properties_typeProperties_server')]"
+					},
+					"LS_SQLSERVER_TABLE_MAXVALUE_properties_typeProperties_database": {
+						"value": "[parameters('LS_SQLSERVER_TABLE_MAXVALUE_properties_typeProperties_database')]"
+					},
+					"LS_SQLSERVER_TABLE_MAXVALUE_properties_typeProperties_userName": {
+						"value": "[parameters('LS_SQLSERVER_TABLE_MAXVALUE_properties_typeProperties_userName')]"
+					},
+					"LS_SqlServerTable_INCREMENTAL_properties_typeProperties_server": {
+						"value": "[parameters('LS_SqlServerTable_INCREMENTAL_properties_typeProperties_server')]"
+					},
+					"LS_SqlServerTable_INCREMENTAL_properties_typeProperties_database": {
+						"value": "[parameters('LS_SqlServerTable_INCREMENTAL_properties_typeProperties_database')]"
+					},
+					"LS_SqlServerTable_INCREMENTAL_properties_typeProperties_userName": {
+						"value": "[parameters('LS_SqlServerTable_INCREMENTAL_properties_typeProperties_userName')]"
+					},
+					"SqlServer1_properties_typeProperties_server": {
+						"value": "[parameters('SqlServer1_properties_typeProperties_server')]"
+					},
+					"SqlServer1_properties_typeProperties_database": {
+						"value": "[parameters('SqlServer1_properties_typeProperties_database')]"
+					},
+					"SqlServer1_properties_typeProperties_userName": {
+						"value": "[parameters('SqlServer1_properties_typeProperties_userName')]"
+					}
+				}
+			},
+			"dependsOn": []
+		}
+	]
+}

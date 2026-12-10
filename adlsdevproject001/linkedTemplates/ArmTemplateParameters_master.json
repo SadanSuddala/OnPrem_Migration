@@ -1,0 +1,72 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adlsdevproject001"
+		},
+		"DS_SQLTABLE_Parquet1_accountKey": {
+			"value": ""
+		},
+		"LS_INCREMENTAL_SOURCE_SQLTABLE_password": {
+			"value": ""
+		},
+		"LS_SQLSERVER_TABLE_MAXVALUE_password": {
+			"value": ""
+		},
+		"LS_SqlServerTable_INCREMENTAL_password": {
+			"value": ""
+		},
+		"SqlServer1_password": {
+			"value": ""
+		},
+		"DS_SQLTABLE_Parquet1_properties_typeProperties_url": {
+			"value": "https://outputdevproject001.dfs.core.windows.net/"
+		},
+		"LS_INCREMENTAL_SOURCE_SQLTABLE_properties_typeProperties_server": {
+			"value": "SADAN-9QQSBD5\\SQLEXPRESS"
+		},
+		"LS_INCREMENTAL_SOURCE_SQLTABLE_properties_typeProperties_database": {
+			"value": "SQLMIGRATION"
+		},
+		"LS_INCREMENTAL_SOURCE_SQLTABLE_properties_typeProperties_userName": {
+			"value": "SA"
+		},
+		"LS_SQLSERVER_TABLE_MAXVALUE_properties_typeProperties_server": {
+			"value": "SADAN-9QQSBD5\\SQLEXPRESS"
+		},
+		"LS_SQLSERVER_TABLE_MAXVALUE_properties_typeProperties_database": {
+			"value": "SQLMIGRATION"
+		},
+		"LS_SQLSERVER_TABLE_MAXVALUE_properties_typeProperties_userName": {
+			"value": "SA"
+		},
+		"LS_SqlServerTable_INCREMENTAL_properties_typeProperties_server": {
+			"value": "SADAN-9QQSBD5\\SQLEXPRESS"
+		},
+		"LS_SqlServerTable_INCREMENTAL_properties_typeProperties_database": {
+			"value": "SqlMigration"
+		},
+		"LS_SqlServerTable_INCREMENTAL_properties_typeProperties_userName": {
+			"value": "sa"
+		},
+		"SqlServer1_properties_typeProperties_server": {
+			"value": "SADAN-9QQSBD5\\SQLEXPRESS"
+		},
+		"SqlServer1_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"SqlServer1_properties_typeProperties_userName": {
+			"value": "sa"
+		},
+		"integrationRuntime1_properties_typeProperties_linkedInfo_resourceId": {
+			"value": "/subscriptions/bcae9905-c02b-4e0b-933a-52e3f395b320/resourcegroups/rgdevsampleproject/providers/Microsoft.DataFactory/factories/adfdevsampleproj/integrationruntimes/integrationRuntime1"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
